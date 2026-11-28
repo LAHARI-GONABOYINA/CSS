@@ -1,0 +1,213 @@
+body {
+    background: linear-gradient(#14532d, #22c55e);
+    margin: 0;
+    font-family: Arial;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    min-height: 100vh;
+    padding: 35px 20px;
+    box-sizing: border-box;
+}
+
+h1 {
+    font-size: 60px;
+    color: white;
+    font-weight: 700;
+    margin-bottom: 5px;
+    font-family: 'Poppins', sans-serif;
+    margin-left: 0;
+    text-align: center;
+}
+.welcome-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0px;
+}
+.welcome-card > p:first-of-type {
+    margin-top: 0;
+}
+.login-card {
+    color: white;
+    background-color: #111827;
+    padding: 35px;
+    width: 360px;
+    max-width: 100%;
+    border-radius: 20px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.3);
+    border: 1px solid #374151;
+    box-sizing: border-box;
+}
+form {
+    color: white;
+    text-align: left;
+}
+label {
+    font-size : 16px ;
+    font-weight: 600;
+    font-family:'Poppins', sans-serif ;
+}
+input[type="text"],
+input[type="password"] {
+    padding:12px ;
+    border : 1px solid #1f2937;
+    border-radius: 8px;
+     color: Black;
+    font-size: 15px;
+    box-sizing: border-box;
+    outline:none;
+}
+input[type="text"] {
+    width:100% ;
+    margin-bottom:20px ;
+}
+input[type="password"] {
+    width :100%;
+    margin-bottom:5px;
+}
+#headone {
+    color: #22c55e;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 10px 0 5px 0;
+    text-align: left;
+}
+.listone ul {
+    color: #9ca3af;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.8;
+    margin-top: 0;
+    padding-left: 20px;
+}
+.listone {
+    background-color: #1f2937;
+    padding: 10px 15px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+button[type="submit"]{
+    background-color:#22c55e;
+    color:white;
+    width:100%;
+    padding:13px;
+    border:none;
+    border-radius:10px;
+    font-family:'Poppins',sans-serif;
+    font-size:16px;
+    font-weight:600;
+    margin-top:15px;
+    cursor:pointer;
+    transition:0.3s;
+}
+.check-box input{ 
+    width:16px;
+    height:16px;
+    accent-color:#22c55e;
+    cursor:pointer;
+}
+.check-box label{
+    color:white;
+    font-family:'poppins',sans-serif;
+    font-size:14px;
+    font-weight:400;
+    cursor:pointer;
+}
+.check-box{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    margin-top:5px;
+}
+.signup{
+    display:flex;
+    justify-content:center ;
+    align-items:center;
+    gap:5px;
+    margin-top:20px;
+}
+#account{
+    color:#9ca3af;
+    font-size:13px;
+    margin:0;
+}
+#signup-link{
+  color: #22c55e;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;   
+}
+#signup-link:hover {
+    color: #16a34a;
+    text-decoration: underline;
+}
+#firstone{
+    color: #e5e7eb;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 0;
+    margin-bottom: 15px;
+    text-align: center;
+    letter-spacing: 0.5px;
+}
+button[type="submit"]:hover {
+    background-color: #16a34a;
+    transform: scale(1.02);
+}
+.password-container {
+    position: relative;
+    width: 100%;
+    margin-bottom: 5px;
+}
+
+.password-container input {
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 0;
+}
+.eye-button {
+    position: absolute;
+    right: 10px;
+    top: 0;
+    height: 100%;
+    width: 20px;
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    color:black;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+}
+
+.eye-button:hover {
+    background: none;
+}
+
+.eye-button:focus {
+    outline: none;
+}
+@media (max-width: 500px) {
+    .login-card {
+        width: calc(100vw - 100px);
+        padding: 25px;
+    }
+
+    h1 {
+        font-size: 45px;
+        margin-left: 0;
+    }
+}
+input::placeholder {
+    color: #9ca3af;
+    opacity: 1;
+}
